@@ -9,6 +9,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -27,7 +28,7 @@ jobs:
       - name: Build Mod
         run: gradle build
 
-      - name: Upload JAR
+      - name: Upload Mod
         uses: actions/upload-artifact@v4
         with:
           name: Cryokinesis-1.0.0
